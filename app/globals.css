@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #f4f4f4;
+}
+
+@theme inline {
+  --color-bg: #0a0a0a;
+  --color-surface: #141414;
+  --color-surface-2: #1b1b1b;
+  --color-border: #262626;
+  --color-accent: #f6b53f;
+  --color-accent-dark: #d99b2b;
+  --color-muted: #9a9a9a;
+
+  --font-display: -apple-system, "Segoe UI", "Poppins", ui-sans-serif, Roboto, sans-serif;
+  --font-body: -apple-system, "Segoe UI", "Inter", ui-sans-serif, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #0a0a0a;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-2);
+  border-radius: 999px;
+}
+
+.section-eyebrow {
+  color: var(--color-accent);
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}

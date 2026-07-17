@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mror25uk1jmha0",
+    "title": "AI-Powered LMS",
+    "shortDescription": "AI-powered LMS for Class 10 & 12 board exam students, with Hinglish doubt-solving, instant summaries, quizzes, and AI-graded answers.",
+    "fullDescription": "BoardPrep AI is a full-stack learning management system built for Indian board exam students, powered by Google Gemini. Students can ask doubts and get instant answers in Hinglish from an AI tutor, turn long chapters into one-page revision summaries, generate board-exam-style mock quizzes on demand, and get their written answers graded the way a CBSE/ICSE examiner would. It also includes progress tracking, daily AI-suggested study goals, a streaks-and-leaderboard system, and a resource vault of notes, PYQs, and videos. Built with Next.js and Tailwind CSS on the frontend, and Node.js/Express with MongoDB on the backend, secured with JWT auth.",
+    "features": [
+      "Hinglish doubt-solving powered by Google Gemini",
+      "AI-generated one-page chapter summaries",
+      "Instant board-exam-style mock quiz generation",
+      "AI answer grading modeled on CBSE/ICSE examiners",
+      "Progress tracking with daily AI-suggested study goals",
+      "Streaks and leaderboard system",
+      "Resource vault of notes, PYQs, and videos",
+      "JWT-secured Node.js/Express + MongoDB backend"
+    ],
+    "link": "https://github.com/Abhi1127-ai/ai-powered-lms",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "mror02u08ou2el",
+    "title": "AI Face Recognition Attendance System",
+    "shortDescription": "AI-based face recognition attendance system that verifies students are present throughout class, not just at check-in.",
+    "fullDescription": "An AI-based face recognition attendance system designed to stop proxy attendance and single-scan \"mark and leave\" exploits common in traditional systems. It uses a hybrid scanning model — an entry scan, random mid-class scans, and an exit scan — verified against face embeddings using RetinaFace for detection and cosine similarity for recognition, with a confidence-based scoring system (present / uncertain / absent) and manual override for teachers. Backend is built with FastAPI and SQLite/SQLAlchemy, secured with JWT auth.",
+    "features": [
+      "Hybrid scan model: entry scan, random mid-class scans, exit scan",
+      "Face detection with RetinaFace, recognition via cosine similarity",
+      "Confidence-based status scoring (present / uncertain / absent)",
+      "Manual override control for teachers",
+      "FastAPI backend with SQLite/SQLAlchemy and JWT auth"
+    ],
+    "link": " https://github.com/Abhi1127-ai/-Face-Detection-Attendance-System",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "mroqxaigxdgo8z",
+    "title": "Aivice",
+    "shortDescription": "AI-powered invoicing SaaS that helps freelancers and small businesses generate, send, and track invoices in minutes.",
+    "fullDescription": "Aivice is an AI invoicing SaaS built with Spring Boot and MongoDB Atlas. It lets users generate, send, and track invoices, with an AI layer powered by Groq that helps draft invoice line items and summaries automatically instead of filling them in by hand. The backend exposes a secured REST API with JWT-based authentication, and invoice data (clients, line items, status) is stored in MongoDB Atlas for fast, flexible querying.",
+    "features": [
+      "Spring Boot REST API secured with JWT authentication",
+      "MongoDB Atlas for invoice, client, and user data",
+      "Groq AI integration for auto-drafting invoice line items and summaries",
+      "Invoice tracking and status management"
+    ],
+    "link": "https://github.com/Abhi1127-ai/Aivice",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "mroqu6gyfvnm48",
+    "title": "Job Finder Bot",
+    "shortDescription": "Multi-tenant job alert platform that scrapes listings across job portals and sends personalized real-time alerts straight to each user's Telegram.",
+    "fullDescription": "Job Finder Bot is a multi-tenant job-alert platform where users sign up, configure their own job preferences, and get personalized alerts sent straight to Telegram. The backend is built with Spring Boot around a merged user model and a linking-code flow that connects each account to its Telegram chat. Job listings are gathered by a Playwright-based scraper running across multiple job portals, with a REST-based integration for portals that expose one directly. The frontend is a React + Vite app with a dark charcoal theme, matching the rest of the platform's aesthetic.",
+    "features": [
+      "Multi-tenant architecture with per-user job preferences",
+      "Playwright-based scraping across multiple job portals",
+      "Personalized real-time Telegram alerts per user",
+      "Linking-code flow to connect accounts to Telegram",
+      "React + Vite frontend with a dark charcoal theme"
+    ],
+    "link": "https://github.com/Abhi1127-ai/job-finder-bot",
+    "image": "",
+    "featured": false
+  }
+]

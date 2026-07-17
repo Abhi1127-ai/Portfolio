@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Java",
+    "percent": 90,
+    "category": "Backend"
+  },
+  {
+    "id": "2",
+    "name": "Spring Boot",
+    "percent": 88,
+    "category": "Backend"
+  },
+  {
+    "id": "3",
+    "name": "MongoDB",
+    "percent": 80,
+    "category": "Database"
+  },
+  {
+    "id": "4",
+    "name": "MySQL",
+    "percent": 82,
+    "category": "Database"
+  },
+  {
+    "id": "5",
+    "name": "REST APIs",
+    "percent": 90,
+    "category": "Backend"
+  },
+  {
+    "id": "6",
+    "name": "JavaScript",
+    "percent": 75,
+    "category": "Frontend"
+  },
+  {
+    "id": "mroqg6p9t7ogh8",
+    "name": "HTML",
+    "percent": 80,
+    "category": "frontend"
+  },
+  {
+    "id": "mroqgg4crhhqlc",
+    "name": "CSS",
+    "percent": 80,
+    "category": "frontend"
+  },
+  {
+    "id": "mroqgsz7avn4xc",
+    "name": "MicroServices",
+    "percent": 80,
+    "category": "Backend"
+  }
+]
