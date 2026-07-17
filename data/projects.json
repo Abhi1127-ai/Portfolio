@@ -15,7 +15,7 @@
       "JWT-secured Node.js/Express + MongoDB backend"
     ],
     "link": "https://github.com/Abhi1127-ai/ai-powered-lms",
-    "image": "",
+    "image": "/uploads/projects/project-1784305862146.png",
     "featured": false
   },
   {
@@ -31,7 +31,7 @@
       "FastAPI backend with SQLite/SQLAlchemy and JWT auth"
     ],
     "link": " https://github.com/Abhi1127-ai/-Face-Detection-Attendance-System",
-    "image": "",
+    "image": "/uploads/projects/project-1784305876729.png",
     "featured": false
   },
   {
@@ -46,7 +46,7 @@
       "Invoice tracking and status management"
     ],
     "link": "https://github.com/Abhi1127-ai/Aivice",
-    "image": "",
+    "image": "/uploads/projects/project-1784305890380.png",
     "featured": false
   },
   {
@@ -62,7 +62,7 @@
       "React + Vite frontend with a dark charcoal theme"
     ],
     "link": "https://github.com/Abhi1127-ai/job-finder-bot",
-    "image": "",
+    "image": "/uploads/projects/project-1784305901720.png",
     "featured": false
   }
 ]
